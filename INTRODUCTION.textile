@@ -1,0 +1,3 @@
+## INRODUCTION
+    As it has been very difficult to sort the items manually so the automatic sorting machine was introducted where it saves time and energy of man and needed here is only  sensors like photo electric sensors or proximity optical sensors intially it was developed to reduce the cost.As we know the manual 
+sorting is quit expensive. Here in automated sorting machine the conveyor belt [1]. Is used where the particals or items are passed where the converyor  belt takes the partical form one end of the machine to another end. IN between these the whole process of sorting takes place. where the proximity sensor or the photo electic sensors[2] are used  
