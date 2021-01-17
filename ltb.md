@@ -4,8 +4,8 @@
 |--|---------|--------|--- |  
 | |machanical/electrical|
 |1| Pneumatic Actuator|
-|2| Pneumatic Pipes|
-|3| AB Plc|
+|2| Pneumatic Pipes| They propel cylindrical containers through networks of tubes by compressed air or by partial vacuum |
+|3| AB Plc|It works by shining a white light at an object and then recording the reflected color, through the filters the photodiode convers the amount of light into current|[light sensors ](https://www.instructables.com/Everything-you-need-to-know-about-colour-sensors/#:~:text=The%20light%20sensor%20works%20by,amount%20of%20light%20to%20current.)
 |4| color Sensor|
 |5| Brackets and Mounts|
 |6| DC Motor|
