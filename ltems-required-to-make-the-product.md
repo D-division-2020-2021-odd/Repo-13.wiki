@@ -3,7 +3,7 @@
 |SL No. |Components or parts used |Mechanism/working principal identified |Links|
 |--|---------|--------|--- |  
 | |mechanical/electrical|
-|1| Pneumatic Actuator|
+|1| Pneumatic Actuator| They convert electrical signals into mechanical force or motion|[click here](https://www.processindustryforum.com/article/what-is-a-pneumatic-actuator#:~:text=By%20definition%2C%20a%20pneumatic%20actuator,compressed%20air%20into%20mechanical%20motion.&text=Consisting%20of%20a%20piston%2C%20cylinder,linear%20or%20rotary%20mechanical%20motions.)
 |2| Pneumatic Pipes| They propel cylindrical containers through networks of tubes by compressed air or by partial vacuum |[click here](https://en.wikipedia.org/wiki/Pneumatic_tube)
 |3| AB Plc|
 |4| color Sensor| It works by shining a white light at an object and then recording the reflected color, through the filters the photodiode convers the amount of light into current|[ click here ](https://www.instructables.com/Everything-you-need-to-know-about-colour-sensors/#:~:text=The%20light%20sensor%20works%20by,amount%20of%20light%20to%20current.)
