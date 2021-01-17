@@ -9,9 +9,9 @@
 |4| /color Sensor|
 |5| /Brackets and Mounts|
 |6| /DC Motor|
-|7|Conveyor Belt| |
-|8|Pneumatic fittings| |
-|9|Pneumatic Valves| |
-|10|Joints and Fixtures| |
-|11|Couplings| |
-|12|Screws and bolts| |           
+|7|Conveyor Belt/| |
+|8|Pneumatic fittings/| |
+|9|Pneumatic Valves/| |
+|10|Joints and Fixtures/| |
+|11|Couplings/| |
+|12|Screws and bolts/| |           
