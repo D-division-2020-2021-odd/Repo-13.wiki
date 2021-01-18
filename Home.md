@@ -4,7 +4,7 @@
 
 
  ##   NEED STATEMENT
- PK Packing industry.Hubballi is trying to package items with different shapes,sizes,and colurs.The industry is looking for an solution for sorting the items before thet are sent for the packaging unit.
+ PK Packing industry.Hubballi is trying to package items with different shapes,sizes,and colours.The industry is looking for an solution for sorting the items before they are sent for the packaging unit.
 ***
   presented by group 13 members ;
  Lingaraj[civil]
