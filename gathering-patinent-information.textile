@@ -1,6 +1,9 @@
-## INRODUCTION
+## INRODUCTION to sorting
     As it has been very difficult to sort the items manually so the automatic sorting machine was introduced where it saves time and energy of man and needed here is only  sensors like photo electric sensors or proximity optical sensors initially it was developed to reduce the cost. As we know the manual 
 sorting is quit expensive. Here in automated sorting machine the conveyor belt [1]. Is used where the particles or items are passed through it. The conveyor  belt takes the particle from one end of the machine to another end. IN between these the whole process of sorting takes place. where the proximity sensor or the photo electric sensors[2] are used  to detect the material i.e plastic bottles,spares,screws,etc.
 
 ## Image
 !https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault.jpg(plc based size sorting bot)!
+ 
+## Introduction To Sorting Based On Screw Length 
+    As we know that the sorting based on screw was very difficult when it comes to height it takes lot of time to sort as a reason in many big industries there are screw sorting machine used which are highly expensive probabily around 8lakh something like that but not as a request of reduce of price and time to sort the screws the best option is 
