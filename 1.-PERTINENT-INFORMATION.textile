@@ -8,3 +8,6 @@ sorting is quit expensive. Here in automated sorting machine the conveyor belt [
 ## Introduction To Sorting Based On Screw Length 
     As we know that the sorting based on screw was very difficult when it comes to height it takes lot of time to sort as a reason in many big industries there are screw sorting machine used which are highly expensive probabily around 8lakh something like that but not as a request of reduce of price and time to sort the screws the best option is to use the machine which reduces the efficency as well as tension of mechanic to fix the screws of perticular size as all screws will frequently get mixed with one another and the person has to spend time just to sepert them according his requirement  and fix them as a reason this sorting machine based on screw size plays very important role in the day to day activities of industries.
   
+
+##design methadology
+ first the screws are sorted based on size of rings,shapes and size.as we can see in this photo that types based on which the screws are sorted 
