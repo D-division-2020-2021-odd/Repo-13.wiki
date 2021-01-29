@@ -18,3 +18,16 @@ sorting is quit expensive. Here in automated sorting machine the conveyor belt [
 
 the machine is designed in such a way that it will sort based on the above categories and gives the number of things sorted totally and in each size also
 where it is sorting the things by using the photo typic sensors which detects the accurate length of screw and sorts based on its indivisual type totally it divies the screw into 4 types from 1/2 inch ,1inch,1.5inch. we can change size as many we want 
+# COMPONENTS USED
+
+| SL. No. | Components or parts used  | Mechanism or Working Principle Identified | Links  |
+|1|
+|2|
+|3|
+|4|
+|5|
+|6|
+|7|
+|8|
+|9|
+
