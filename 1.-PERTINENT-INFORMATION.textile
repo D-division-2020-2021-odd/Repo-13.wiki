@@ -22,7 +22,7 @@ where it is sorting the things by using the photo typic sensors which detects th
 #.5 COMPONENTS USED
 
 | SL. No. | Components or parts used  | Mechanism or Working Principle Identified | Links  |
-|1|
+|1| photoelectric sensors | transmists the phototypic  
 |2|
 |3|
 |4|
