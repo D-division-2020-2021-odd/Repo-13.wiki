@@ -22,10 +22,10 @@ where it is sorting the things by using the photo typic sensors which detects th
 #.5 COMPONENTS USED
 
 | SL. No. | Components or parts used  | Mechanism or Working Principle Identified | Links  |
-|1| photoelectric sensors | transmists the phototypic  
-|2|
-|3|
-|4|
+|1| photoelectric sensors | transmists the phototypic radiations into electic signals|"click here":https://www.keyence.co.in/ss/products/sensor/sensorbasics/photoelectric/info/|
+|2|convery belt | transports the material from one place to another place | "click here":https://en.wikipedia.org/wiki/Conveyor_belt|
+|3|digital display | displays the number of screws sorted | "click here":https://en.wikipedia.org/wiki/Display_device|
+|4| 
 |5|
 |6|
 |7|
