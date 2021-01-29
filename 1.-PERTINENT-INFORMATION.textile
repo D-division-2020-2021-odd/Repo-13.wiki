@@ -1,15 +1,15 @@
-## INRODUCTION TO SORTING
+## .1 INRODUCTION TO SORTING
     As it has been very difficult to sort the items manually so the automatic sorting machine was introduced where it saves time and energy of man and needed here is only  sensors like photo electric sensors or proximity optical sensors initially it was developed to reduce the cost. As we know the manual 
 sorting is quit expensive. Here in automated sorting machine the conveyor belt [1]. Is used where the particles or items are passed through it. The conveyor  belt takes the particle from one end of the machine to another end. IN between these the whole process of sorting takes place. where the proximity sensor or the photo electric sensors[2] are used  to detect the material i.e plastic bottles,spares,screws,etc.
 
-## Image
+## .2 Image
 !https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault.jpg(plc based size sorting bot)!
  
-## .1Introduction To Sorting Based On Screw Length 
+## .3 Introduction To Sorting Based On Screw Length 
     As we know that the sorting based on screw was very difficult when it comes to height it takes lot of time to sort as a reason in many big industries there are screw sorting machine used which are highly expensive probabily around 8lakh something like that but not as a request of reduce of price and time to sort the screws the best option is to use the machine which reduces the efficency as well as tension of mechanic to fix the screws of perticular size as all screws will frequently get mixed with one another and the person has to spend time just to sepert them according his requirement  and fix them as a reason this sorting machine based on screw size plays very important role in the day to day activities of industries.
   
 
-## .2design methadology
+## .4 DESIGN METHORDOLOGY
  First the screws are sorted based on size of rings,shapes and size.as we can see in this photo that types based on which the screws are sorted 
  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h1.jpg!  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h2.jpg!
 !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h3.jpg!  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h5.jpg!
@@ -18,7 +18,8 @@ sorting is quit expensive. Here in automated sorting machine the conveyor belt [
 
 the machine is designed in such a way that it will sort based on the above categories and gives the number of things sorted totally and in each size also
 where it is sorting the things by using the photo typic sensors which detects the accurate length of screw and sorts based on its indivisual type totally it divies the screw into 4 types from 1/2 inch ,1inch,1.5inch. we can change size as many we want 
-# COMPONENTS USED
+
+#.5 COMPONENTS USED
 
 | SL. No. | Components or parts used  | Mechanism or Working Principle Identified | Links  |
 |1|
@@ -30,4 +31,6 @@ where it is sorting the things by using the photo typic sensors which detects th
 |7|
 |8|
 |9|
-
+## .6 REFERENCES
+ 1.1 journal [journal of research,volume 02,issue 04,published in june 2016]
+ 1.4 WEBSITE "images of screw":https://www.gemmachinery.com/products/machine15.htm
