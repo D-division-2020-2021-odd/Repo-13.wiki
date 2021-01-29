@@ -21,7 +21,7 @@ where it is sorting the things by using the photo typic sensors which detects th
 # COMPONENTS USED
 
 | SL. No. | Components or parts used  | Mechanism or Working Principle Identified | Links  |
-|--------|---------------------------|-------------------------------------------|---------|
+|-----|-------|---------|---------|
 |1|
 |2|
 |3|
