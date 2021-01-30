@@ -34,3 +34,4 @@ where it is sorting the things by using the photo typic sensors which detects th
 ## .6 REFERENCES
  1.1 journal [journal of research,volume 02,issue 04,published in june 2016]
  1.4 WEBSITE "images of screw":https://www.gemmachinery.com/products/machine15.htm
+3.!https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault.jpg(plc based size sorting bot)!
