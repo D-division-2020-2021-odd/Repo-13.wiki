@@ -41,7 +41,7 @@ The sorting process is controlled and handled by Arduino Microcontroller. Automa
     *can place a pile of screws in to a bowl which uses vibrations to move screws one by one into a position to be scanned accurately
 
 now let us look at the flow chart of it
-
+!https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/PDR.pdf%20and%201%20more%20page%20-%20Personal%20-%20Microsoft_%20Edge%2030-01-2021%2010_43_48%20AM.jpg(how it works actually)!
 
 the machine is designed in such a way that it will sort based on the above categories and gives the number of things sorted totally and in each size also
 where it is sorting the things by using the photo typic sensors which detects the accurate length of screw and sorts based on its indivisual type totally it divies the screw into 4 types from 1/2 inch ,1inch,1.5inch. we can change size as many we want 
