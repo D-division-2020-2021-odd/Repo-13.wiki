@@ -14,6 +14,16 @@ sorting is quit expensive. Here in automated sorting machine the conveyor belt [
  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h1.jpg!  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h2.jpg!
 !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h3.jpg!  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h5.jpg!
 !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h6.jpg!
+#  Individualizer
+
+##  Requirement
+    *Able to separate and move screws in to loading position one at a time.  
+    *Takes input from backend system letting it know when to stop and resume loading screws
+    *Response time under 100 ms
+
+##  Implementation
+    *Vibratory bowlfeeder
+    *can place a pile of screws in to a bowl which uses vibrations to move screws one by one into a position to be scanned accurately
 
 
 the machine is designed in such a way that it will sort based on the above categories and gives the number of things sorted totally and in each size also
