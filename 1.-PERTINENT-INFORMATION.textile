@@ -76,11 +76,7 @@ where it is sorting the things by using the photo typic sensors which detects th
 
 ## .6 REFERENCES
  [1]. Acy M.Kottalil,(2016),Automatic sorting machine,Journal for research 2(4),66-70.ISSN:2395-7549
-
  [2]jordan balskus,(2018)automated screw organization system,1,1-22 
-
  [3]images of screwshttps://www.gemmachinery.com/products/machine15.htm
-
  [4}image based on sorting https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault
-
 [5]https://medium.com/@lidianvilazio/different-types-of-sorting-9a0e064622d8
