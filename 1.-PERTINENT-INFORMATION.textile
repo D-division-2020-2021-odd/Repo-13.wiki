@@ -19,6 +19,22 @@ The sorting process is controlled and handled by Arduino Microcontroller. Automa
 
 ## .2 Image[3]
 !https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault.jpg(plc based size sorting bot)!
+
+## Different types of sorting…[5]
+Sorting is nothing but organizing data, giving some order to it.
+Let’s talk about some of them:
+Bubble Sort:
+The bubble sort makes multiple passes through a list. It compares adjacent items and exchanges those that are out of order. Each pass through the list places the next largest value in its proper place. In essence, each item “bubbles” up to the location where it belongs.
+Insertion Sort:
+Insertion sort is a simple sorting algorithm that builds the final sorted array (or list) one item at a time. It is much less efficient on large lists than more advanced algorithms such as quicksort, heapsort, or merge sort.
+Selection Sort:
+The selection sort algorithm sorts an array by repeatedly finding the minimum element (considering ascending order) from unsorted part and putting it at the beginning. The algorithm maintains two subarrays in a given array.
+Quick Sort:
+Like Merge Sort, QuickSort is a Divide and Conquer algorithm. It picks an element as pivot and partitions the given array around the picked pivot. There are many different versions of quickSort that pick pivot in different ways.
+Merge Sort:
+Merge sort is a sorting technique based on divide and conquer technique. With worst-case time complexity being Ο(n log n), it is one of the most respected algorithms. Merge sort first divides the array into equal halves and then combines them in a sorted manner.
+Heap Sort:
+Heap sort is a comparison based sorting technique based on Binary Heap data structure. It is similar to selection sort where we first find the maximum element and place the maximum element at the end. We repeat the same process for remaining element.
  
 ## .3 Introduction To Sorting Based On Screw Length 
     As we know that the sorting based on screw was very difficult when it comes to height it takes lot of time to sort as a reason in many big industries there are screw sorting machine used which are highly expensive probabily around 8lakh something like that but not as a request of reduce of price and time to sort the screws the best option is to use the machine which reduces the efficency as well as tension of mechanic to fix the screws of perticular size as all screws will frequently get mixed with one another and the person has to spend time just to sepert them according his requirement  and fix them as a reason this sorting machine based on screw size plays very important role in the day to day activities of industries.
@@ -63,3 +79,4 @@ where it is sorting the things by using the photo typic sensors which detects th
  [2]jordan balskus,(2018)automated screw organization system,1,1-22 
  [3]images of screwshttps://www.gemmachinery.com/products/machine15.htm
  [4}image based on sorting https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault
+[5]https://medium.com/@lidianvilazio/different-types-of-sorting-9a0e064622d8
