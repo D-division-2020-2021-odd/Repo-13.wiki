@@ -55,7 +55,7 @@ where it is sorting the things by using the photo typic sensors which detects th
 |4| dc motor |rotate the objectives | "click here":https://en.wikipedia.org/wiki/DC_motor|
 |5|arduino uno controller| to control the programing | "click here":https://en.wikipedia.org/wiki/Arduino_Uno|
 |6|ir sensor| to detect obstacle|"click here":https://robu.in/ir-sensor-working/|
-|7|proximity sensor|dectects the obstical|"click here":https://www.pantechsolutions.net/blog/digital-counter-using-proximity-sensor/
+|7|proximity sensor|dectects the obstical|"click here":https://www.pantechsolutions.net/blog/digital-counter-using-proximity-sensor/|
 
 
 ## .6 REFERENCES
