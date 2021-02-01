@@ -3,7 +3,7 @@
 sorting is quit expensive. Here in automated sorting machine the conveyor belt [1]. Is used where the particles or items are passed through it. The conveyor  belt takes the particle from one end of the machine to another end. IN between these the whole process of sorting takes place. where the proximity sensor or the photo electric sensors[2] are used  to detect the material i.e plastic bottles,spares,screws,etc.
 
 
-*Now let us take examples of sorting*
+*Now let us take examples of sorting*[2]
    The concept of automatic sorting arose due to the difficulties faced by packaging industries. The idea of sorting has existed for quite a while after there have been advancements in the technology
 
 Shen and Hassan[1]states that an approach for continuous recognition and the sorting of objects in to their respective and desired location 
@@ -17,14 +17,14 @@ kulkarni et al. [4] has implemented the sorting of the boxes using a barcode, wh
 
 The sorting process is controlled and handled by Arduino Microcontroller. Automating every sector of industry is an important step towards increasing efficiency and reducing human related errors, here we try to automate the sorting process by using controller. The program fed in the Arduino controls the entire process.[5]  
 
-## .2 Image
+## .2 Image[3]
 !https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault.jpg(plc based size sorting bot)!
  
 ## .3 Introduction To Sorting Based On Screw Length 
     As we know that the sorting based on screw was very difficult when it comes to height it takes lot of time to sort as a reason in many big industries there are screw sorting machine used which are highly expensive probabily around 8lakh something like that but not as a request of reduce of price and time to sort the screws the best option is to use the machine which reduces the efficency as well as tension of mechanic to fix the screws of perticular size as all screws will frequently get mixed with one another and the person has to spend time just to sepert them according his requirement  and fix them as a reason this sorting machine based on screw size plays very important role in the day to day activities of industries.
   
 
-## .4 DESIGN METHORDOLOGY
+## .4 DESIGN METHORDOLOGY[4]
  First the screws are sorted based on size of rings,shapes and size.as we can see in this photo that types based on which the screws are sorted 
  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h1.jpg!  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h2.jpg!
 !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h3.jpg!  !https://github.com/D-division-2020-2021-odd/Repo-13/blob/main/h5.jpg!
@@ -60,5 +60,6 @@ where it is sorting the things by using the photo typic sensors which detects th
 
 ## .6 REFERENCES
  [1]. Acy M.Kottalil,(2016),Automatic sorting machine,Journal for research 2(4),66-70.ISSN:2395-7549
+ [2]jordan balskus,(2018)automated screw organization system,1,1-22 
  [3]images of screwshttps://www.gemmachinery.com/products/machine15.htm
- [2}image based on sorting https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault
+ [4}image based on sorting https://i.ytimg.com/vi/-7echrrVSKc/maxresdefault
