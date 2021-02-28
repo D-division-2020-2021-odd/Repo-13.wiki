@@ -5,7 +5,7 @@
  | Design Idea N0. | Objective | Score given |   Justification  |
  |-----------------|-----------|-------------|------------------|
  |      | Safety |     |      |      |
- |      | Ease of Use |    |     |     |
+ |   1   | Ease of Use |    |     |     |
  |      | Portability |    |     |     |
  |      | Use of Standard Parts |    |    |     |     
  |      |  Cost    |      |     |       |
@@ -17,7 +17,7 @@
  | Design Idea N0. | Objective | Score given |   Justification  |
  |-----------------|-----------|-------------|------------------|
  |      | Safety |     |      |      |
- |      | Ease of Use |    |     |     |
+ | 2     | Ease of Use |    |     |     |
  |      | Portability |    |     |     |
  |      | Use of Standard Parts |    |    |     |     
  |      |  Cost    |      |     |       |
@@ -30,7 +30,7 @@
  | Design Idea N0. | Objective | Score given |   Justification  |
  |-----------------|-----------|-------------|------------------|
  |      | Safety |     |      |      |
- |      | Ease of Use |    |     |     |
+ | 3    | Ease of Use |    |     |     |
  |      | Portability |    |     |     |
  |      | Use of Standard Parts |    |    |     |     
  |      |  Cost    |      |     |       |
@@ -44,7 +44,7 @@
  | Design Idea N0. | Objective | Score given |   Justification  |
  |-----------------|-----------|-------------|------------------|
  |      | Safety |     |      |      |
- |      | Ease of Use |    |     |     |
+ | 4    | Ease of Use |    |     |     |
  |      | Portability |    |     |     |
  |      | Use of Standard Parts |    |    |     |     
  |      |  Cost    |      |     |       |
